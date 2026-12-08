@@ -6,12 +6,12 @@ import numpy as np
 import pandas as pd
 
 st.title("Web App")
-st.write("**これがstreamlitアプリ**")
+st.write("**中午去吃汉堡王**")
 
-answer = st.button('Say hello')
+answer = st.button('好的')
 
 if answer == True:
-     st.write('你好的很')
+     st.write('还要吃冰淇淋')
 else:
      st.write('Goodbye')
     
