@@ -11,7 +11,7 @@ st.write("**これがstreamlitアプリ**")
 answer = st.button('Say hello')
 
 if answer == True:
-     st.write('Why hello there')
+     st.write('你好的很')
 else:
      st.write('Goodbye')
     
